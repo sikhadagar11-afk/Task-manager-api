@@ -6,7 +6,7 @@ npm install express mongoose dotenv
 
 👉 index.
 js file banao:
-
+TextDecoderStream
 const express = require("express");
 const app = express();
 
