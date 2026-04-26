@@ -4,7 +4,8 @@ npm init -y
 npm install express mongoose dotenv
 📂 Step 2: Basic server code
 
-👉 index.js file banao:
+👉 index.
+js file banao:
 
 const express = require("express");
 const app = express();
